@@ -21,15 +21,15 @@ This repository is built for **SaaS founders, product marketers, agencies, B2B t
 
 ---
 
+<!-- CLIPRISE_LINKING_START -->
 ## Related Cliprise GitHub resources
 
-- [Awesome AI App Promo Video Prompts](https://github.com/cliprise/awesome-ai-app-promo-video-prompts)
-- [Awesome AI Video Ads Prompts](https://github.com/cliprise/awesome-ai-video-ads-prompts)
-- [Best AI Video Generator Resources](https://github.com/cliprise/best-ai-video-generator-resources)
-- [Awesome AI UGC Video Prompts](https://github.com/cliprise/awesome-ai-ugc-video-prompts)
-
----
-
+- [Awesome AI app promo video prompts](https://github.com/cliprise/awesome-ai-app-promo-video-prompts) - mobile UI, store listings, and product-led video prompts.
+- [Awesome AI video ads prompts](https://github.com/cliprise/awesome-ai-video-ads-prompts) - paid social and performance video ad prompt structures.
+- [Awesome AI UGC video prompts](https://github.com/cliprise/awesome-ai-ugc-video-prompts) - creator-native patterns with compliance-conscious structure.
+- [Best AI video generator resources](https://github.com/cliprise/best-ai-video-generator-resources) - comparison frameworks, cost signals, and workflow starters for AI video generation.
+- [Awesome AI thumbnail prompts](https://github.com/cliprise/awesome-ai-thumbnail-prompts) - YouTube and social cover prompts with readable negative space.
+<!-- CLIPRISE_LINKING_END -->
 ## What this repository is
 
 This repository is a practical resource hub for users searching for:
